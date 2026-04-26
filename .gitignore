@@ -1,0 +1,25 @@
+# Dependencies
+node_modules/
+
+# Build output
+book/ChatGPT-Images-2.0-完全实践指南.pdf
+
+# Temporary files
+/tmp/
+*.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Pandoc temp
+book-styled.html
+
+# Original single-file draft (content is in book/chapters/)
+ChatGPT-Image-2-完全实践指南.md
